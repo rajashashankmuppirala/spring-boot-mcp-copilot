@@ -1,8 +1,0 @@
-spring:
-  ai:
-    mcp:
-      server:
-        enabled: true
-        name: mcp-copilot-local-md
-        version: 1.0.0
-        transport: stdio
